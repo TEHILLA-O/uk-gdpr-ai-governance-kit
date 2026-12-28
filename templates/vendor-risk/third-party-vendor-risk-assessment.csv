@@ -1,0 +1,6 @@
+vendor_id,vendor_name,service_description,data_processed,processes_personal_data,sub_processors,uk_gdpr_dpa_in_place,international_transfer,transfer_mechanism,ai_training_opt_out,security_certifications,sla_reviewed,inherent_risk_score,residual_risk_score,owner,last_reviewed,next_review,status
+VEN-001,Northbridge Cloud Ltd,UK-region cloud hosting,Customer account data; application logs,Yes,Northbridge Support Services Ltd,Yes,No,N/A,N/A,ISO 27001; Cyber Essentials Plus,Yes,12,6,CISO,2026-11-15,2027-11-15,Active
+VEN-002,Helios Mail Ltd,Transactional and marketing email,Names; email addresses; message content,Yes,Helios Delivery Inc,Yes,Yes,UK IDTA,Yes,ISO 27001,Yes,15,8,Head of Marketing,2026-11-15,2027-11-15,Active
+VEN-003,Lumen Assist Ltd,Generative AI support assistant,Support ticket text which may include personal data,Yes,Lumen Model Hosting Ltd,Yes,Yes,UK Addendum to EU SCCs,Yes,ISO 27001; SOC 2 Type II,Yes,20,10,Head of Customer Operations,2026-11-15,2027-11-15,Active
+VEN-004,Oak and Pine Payroll Ltd,Payroll bureau,Employee identity; pay; bank details,Yes,None declared,Yes,No,N/A,N/A,Cyber Essentials,Yes,16,7,Head of People,2026-11-15,2027-11-15,Active
+VEN-005,Papertrail Office Supplies,Stationery and workplace supplies,Business contact details only,No,None declared,No,No,N/A,N/A,None,Yes,3,2,Facilities Manager,2026-11-15,2027-11-15,Active

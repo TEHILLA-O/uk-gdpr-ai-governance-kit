@@ -1,0 +1,84 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "grckit"
+version = "1.0.0"
+description = "UK GDPR, ISO 27001 and AI governance starter kit with a validation CLI."
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.11"
+authors = [{ name = "Tehilla" }]
+keywords = [
+  "uk-gdpr",
+  "iso-27001",
+  "ai-governance",
+  "dpia",
+  "ropa",
+  "grc",
+  "compliance",
+]
+classifiers = [
+  "Development Status :: 5 - Production/Stable",
+  "Environment :: Console",
+  "Intended Audience :: Information Technology",
+  "License :: OSI Approved :: MIT License",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Programming Language :: Python :: 3.13",
+  "Topic :: Office/Business",
+  "Typing :: Typed",
+]
+dependencies = [
+  "typer>=0.12.0",
+  "rich>=13.7.0",
+]
+
+[project.optional-dependencies]
+dev = [
+  "pytest>=8.0.0",
+  "ruff>=0.6.0",
+]
+
+[project.scripts]
+grckit = "grckit.cli:app"
+
+[project.urls]
+Homepage = "https://github.com/TEHILLA-O/uk-gdpr-ai-governance-kit"
+Repository = "https://github.com/TEHILLA-O/uk-gdpr-ai-governance-kit"
+Issues = "https://github.com/TEHILLA-O/uk-gdpr-ai-governance-kit/issues"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/grckit"]
+
+[tool.hatch.build.targets.wheel.force-include]
+"templates" = "grckit/templates"
+
+[tool.hatch.build.targets.sdist]
+include = [
+  "/src",
+  "/templates",
+  "/tests",
+  "/README.md",
+  "/LICENSE",
+  "/pyproject.toml",
+]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"
+pythonpath = ["src"]
+
+[tool.ruff]
+target-version = "py311"
+line-length = 100
+src = ["src", "tests"]
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B", "SIM"]
+
+[tool.ruff.format]
+quote-style = "double"
+indent-style = "space"
